@@ -51,10 +51,10 @@ jemon colum 1 ke jodi order-4 dei tahole se 4 number e cole jabe r jdi colum 4 k
 
 
 * Margin - 
-m - margin sob dik theke
-ml- margin left
-mr- margin right
-mt- margin top
-mb- margin bottom
+>  m - margin sob dik theke
+>  ml- margin left
+>  mr- margin right
+>  mt- margin top
+>  mb- margin bottom
 
 *Padding - 
