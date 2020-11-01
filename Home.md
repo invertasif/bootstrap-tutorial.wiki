@@ -32,3 +32,12 @@ Bootstrap Grid Class:
 * col-lg-* (where * -> 1-12)
 * col-md-* (where * -> 1-12)
 * col-sm-* (where * -> 1-12)
+
+
+Offset -- use kora hoy akta colum er pore ba age gap rakhar jonno 
+offset-(colum & number)
+
+* offset-xl-* (where * -> 1-12)
+* offset-lg-* (where * -> 1-12)
+* offset-md-* (where * -> 1-12)
+* offset-sm-* (where * -> 1-12)
