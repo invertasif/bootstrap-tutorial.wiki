@@ -50,11 +50,11 @@ Reordering column:
 jemon colum 1 ke jodi order-4 dei tahole se 4 number e cole jabe r jdi colum 4 ke order-1 dei tahole se 1 number e cole asbe.
 
 
-* Margin - 
->  m - margin sob dik theke
->  ml- margin left
->  mr- margin right
->  mt- margin top
->  mb- margin bottom
+* Margin - sizes(0-5)
+  m - margin sob dik theke 
+  ml- margin left
+  mr- margin right
+  mt- margin top
+  mb- margin bottom
 
 *Padding - 
