@@ -28,7 +28,7 @@ Bootstrap Grid Class:
 .row -> .col1  .col2  .col3  .col4  .col5  .col6  .col7  .col8  .col9  .col10 .col11  .col12  
 
 .col (column) er breakpoint :
-* col-xl-* (where 8 -> 1-12)
-* col-lg-* (where 8 -> 1-12)
-* col-md-* (where 8 -> 1-12)
-* col-sm-* (where 8 -> 1-12)
+* col-xl-* (where * -> 1-12)
+* col-lg-* (where * -> 1-12)
+* col-md-* (where * -> 1-12)
+* col-sm-* (where * -> 1-12)
