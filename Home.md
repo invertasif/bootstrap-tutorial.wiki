@@ -41,3 +41,10 @@ offset-(colum & number)
 * offset-lg-* (where * -> 1-12)
 * offset-md-* (where * -> 1-12)
 * offset-sm-* (where * -> 1-12)
+
+
+Reordering column: 
+* Reordering class - (order-last & order-first) jodi kono colum ke order last likhe dea hoy tahole seta last e show korbe r jdi first lekha hoy tahole se first e show korbe.
+
+* Reordering e jdi 3 er besi colum thake tahole tokhn colum er position use kore amra colum ke age pore likte parbo.
+jemon colum 1 ke jodi order-4 dei tahole se 4 number e cole jabe r jdi colum 4 ke order-1 dei tahole se 1 number e cole asbe.
