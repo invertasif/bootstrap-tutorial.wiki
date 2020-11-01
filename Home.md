@@ -48,3 +48,13 @@ Reordering column:
 
 * Reordering e jdi 3 er besi colum thake tahole tokhn colum er position use kore amra colum ke age pore likte parbo.
 jemon colum 1 ke jodi order-4 dei tahole se 4 number e cole jabe r jdi colum 4 ke order-1 dei tahole se 1 number e cole asbe.
+
+
+* Margin - 
+m - margin sob dik theke
+ml- margin left
+mr- margin right
+mt- margin top
+mb- margin bottom
+
+*Padding - 
