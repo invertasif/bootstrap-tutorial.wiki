@@ -9,3 +9,7 @@ Bootstrap tutorial
 <div class="container-fluid">
   
 </div>
+
+
+Bootstrap layout class sequence: 
+.container --child--->.row---child-->.column
