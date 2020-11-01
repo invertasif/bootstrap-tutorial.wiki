@@ -13,3 +13,16 @@ Bootstrap tutorial
 
 Bootstrap layout class sequence: 
 .container --child--->.row---child-->.column
+
+
+Bootstrap brake-points: 
+* Extra Large
+* Large
+* Medium
+* Small
+* Extra Small
+
+
+Bootstrap Grid Class: 
+
+
