@@ -1,1 +1,7 @@
 Bootstrap tutorial 
+
+
+
+# Layout 
+
+ .container-fluid ব্যবহার করা হয় ওয়েবসাইট এর পেইজ এর ফুল width দেখানর জন্য
